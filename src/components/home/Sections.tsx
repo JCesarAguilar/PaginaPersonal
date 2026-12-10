@@ -163,7 +163,7 @@ export function ProjectsBlock({ locale }: { locale: Locale }) {
                 {project.description}
               </p>
               {project.metrics.length > 0 && (
-                <dl className="flex flex-wrap gap-x-6 gap-y-2">
+                <dl className="flex flex-col gap-y-2">
                   {project.metrics.map((m) => (
                     <div key={m.label} className="flex items-baseline gap-2">
                       <dt className="order-2 text-xs text-fog">{m.label}</dt>

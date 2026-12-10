@@ -19,10 +19,9 @@ export const PROJECTS: Project[] = [
       "PostHog",
     ],
     metrics: [
-      { value: "+90", label: "abogados registrados" },
-      { value: "+50", label: "clientes contactaron a un abogado" },
-      { value: "x3", label: "impresiones en Google en un mes" },
-      { value: "16%", label: "conversión a registro en el lanzamiento" },
+      { value: "+100", label: "abogados registrados" },
+      { value: "+100", label: "clientes contactaron a un abogado" },
+      { value: "x15", label: "impresiones en Google en dos meses" },
     ],
     image: "/images/projects/redlegal.webp",
     imageAlt: "Captura de RedLegal.pe en funcionamiento",

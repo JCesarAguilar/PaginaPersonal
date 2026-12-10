@@ -19,10 +19,9 @@ export const PROJECTS: Project[] = [
       "PostHog",
     ],
     metrics: [
-      { value: "+90", label: "registered lawyers" },
-      { value: "+50", label: "clients contacted a lawyer" },
-      { value: "x3", label: "Google impressions in one month" },
-      { value: "16%", label: "sign-up conversion at launch" },
+      { value: "+100", label: "registered lawyers" },
+      { value: "+100", label: "clients contacted a lawyer" },
+      { value: "x15", label: "Google impressions in two months" },
     ],
     image: "/images/projects/redlegal.webp",
     imageAlt: "Screenshot of RedLegal.pe in use",
