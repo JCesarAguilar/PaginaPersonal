@@ -29,6 +29,51 @@ export const PROJECTS: Project[] = [
     liveUrl: "https://redlegal.pe",
   },
   {
+    slug: "marchand-ramos-web",
+    tag: "Sitio web corporativo",
+    title: "Marchand Ramos Contratistas Generales",
+    description:
+      "Sitio corporativo de una constructora peruana de edificaciones, viviendas y obras civiles. Me encargué del diseño, el frontend y el despliegue: servicios, portafolio de obras y contacto, con imágenes optimizadas y SEO para Google.",
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vercel"],
+    metrics: [],
+    image: "/images/projects/marchand-ramos.webp",
+    imageAlt: "Inicio del sitio web de Marchand Ramos Contratistas Generales",
+    liveUrl: "https://marchand-ramos-web.vercel.app/",
+  },
+  {
+    slug: "atenia",
+    tag: "Sitio web · Agencia de tecnología",
+    title: "AtenIA",
+    description:
+      "Sitio de agencia de desarrollo web e IA para empresas en Perú. Lo diseñé y programé de cero: servicios, proceso de trabajo, preguntas frecuentes y un formulario validado que arma la solicitud de cotización y la envía por WhatsApp. SEO técnico con datos estructurados e imagen Open Graph generada por código.",
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "React Hook Form",
+      "Zod",
+    ],
+    metrics: [],
+    image: "/images/projects/atenia.webp",
+    imageAlt: "Inicio del sitio web de AtenIA",
+    liveUrl: "https://atenia-web-gray.vercel.app/",
+  },
+  {
+    slug: "multi-agent-support",
+    tag: "Sistema multiagente",
+    title: "Soporte interno multiagente",
+    description:
+      "Un agente orquestador clasifica cada consulta interna y la deriva al agente RAG del área correcta (RR. HH., TI o Finanzas), que responde citando la fuente. Un agente evaluador califica cada respuesta.",
+    stack: ["Python", "LangChain", "OpenAI", "Chroma", "Langfuse", "Pydantic"],
+    metrics: [
+      { value: "17/17", label: "consultas derivadas al área correcta" },
+      { value: "8,7/10", label: "calidad promedio según el evaluador" },
+    ],
+    cover: "agents",
+    codeUrl: `${GITHUB}/multi-agent-support`,
+  },
+  {
     slug: "voice-receptionist",
     tag: "Agente de voz",
     title: "Lucía, recepcionista de voz con IA",
@@ -67,30 +112,16 @@ export const PROJECTS: Project[] = [
     liveUrl: "https://alma-host-frontend.vercel.app/",
   },
   {
-    slug: "multi-agent-support",
-    tag: "Sistema multiagente",
-    title: "Soporte interno multiagente",
-    description:
-      "Un agente orquestador clasifica cada consulta interna y la deriva al agente RAG del área correcta (RR. HH., TI o Finanzas), que responde citando la fuente. Un agente evaluador califica cada respuesta.",
-    stack: ["Python", "LangChain", "OpenAI", "Chroma", "Langfuse", "Pydantic"],
-    metrics: [
-      { value: "17/17", label: "consultas derivadas al área correcta" },
-      { value: "8,7/10", label: "calidad promedio según el evaluador" },
-    ],
-    cover: "agents",
-    codeUrl: `${GITHUB}/multi-agent-support`,
-  },
-  {
-    slug: "marchand-ramos-web",
+    slug: "canales-hernandez-abogados",
     tag: "Sitio web corporativo",
-    title: "Marchand Ramos Contratistas Generales",
+    title: "Canales Hernández Abogados",
     description:
-      "Sitio corporativo de una constructora peruana de edificaciones, viviendas y obras civiles. Me encargué del diseño, el frontend y el despliegue: servicios, portafolio de obras y contacto, con imágenes optimizadas y SEO para Google.",
+      "Sitio de un estudio jurídico de San Isidro, Lima, especializado en litigios, derecho penal económico, compliance y trazabilidad minera. Incluye una página por cada área de práctica, perfiles del equipo con sus publicaciones en PDF, página de clientes y contacto por WhatsApp según el tema de consulta, con SEO local y datos estructurados.",
     stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vercel"],
     metrics: [],
-    image: "/images/projects/marchand-ramos.webp",
-    imageAlt: "Inicio del sitio web de Marchand Ramos Contratistas Generales",
-    liveUrl: "https://marchand-ramos-web.vercel.app/",
+    image: "/images/projects/canales-hernandez.webp",
+    imageAlt: "Inicio del sitio web de Canales Hernández Abogados",
+    liveUrl: "https://canaleshernandezabogados.com",
   },
   {
     slug: "contract-comparison-agent",

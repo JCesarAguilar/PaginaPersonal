@@ -7,6 +7,19 @@ const GH = "https://github.com/JCesarAguilar";
 export const ARCHIVE: ArchiveItem[] = [
   {
     year: 2026,
+    title: "AtenIA",
+    madeAt: "AtenIA",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Zod"],
+    liveUrl: "https://atenia-web-gray.vercel.app/",
+  },
+  {
+    year: 2026,
+    title: "Canales Hernández Abogados",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS"],
+    liveUrl: "https://canaleshernandezabogados.com",
+  },
+  {
+    year: 2026,
     title: "Lucía, recepcionista de voz con IA",
     stack: ["Python", "FastAPI", "Vapi", "Twilio", "Langfuse"],
     codeUrl: `${GH}/voice-receptionist`,
@@ -115,7 +128,7 @@ export const ARCHIVE: ArchiveItem[] = [
   },
   {
     year: 2025,
-    title: "Canales Hernández Abogados",
+    title: "Canales Hernández Abogados (v1)",
     stack: ["Next.js", "React"],
     liveUrl: "https://landingpage-lawyer.vercel.app",
     codeUrl: `${GH}/LandingPage-Lawyer`,

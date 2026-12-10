@@ -29,6 +29,51 @@ export const PROJECTS: Project[] = [
     liveUrl: "https://redlegal.pe",
   },
   {
+    slug: "marchand-ramos-web",
+    tag: "Corporate website",
+    title: "Marchand Ramos Contratistas Generales",
+    description:
+      "Corporate website for a Peruvian construction company building commercial buildings, housing and civil works. I handled design, frontend and deployment: services, project portfolio and contact, with optimized images and SEO for Google.",
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vercel"],
+    metrics: [],
+    image: "/images/projects/marchand-ramos.webp",
+    imageAlt: "Marchand Ramos Contratistas Generales website home page",
+    liveUrl: "https://marchand-ramos-web.vercel.app/",
+  },
+  {
+    slug: "atenia",
+    tag: "Website · Tech agency",
+    title: "AtenIA",
+    description:
+      "Website for a web development and AI agency for businesses in Peru. I designed and built it from scratch: services, work process, FAQ and a validated form that assembles the quote request and sends it over WhatsApp. Technical SEO with structured data and a code-generated Open Graph image.",
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "React Hook Form",
+      "Zod",
+    ],
+    metrics: [],
+    image: "/images/projects/atenia.webp",
+    imageAlt: "Homepage of the AtenIA website",
+    liveUrl: "https://atenia-web-gray.vercel.app/",
+  },
+  {
+    slug: "multi-agent-support",
+    tag: "Multi-agent system",
+    title: "Multi-agent internal support",
+    description:
+      "An orchestrator agent classifies each internal question and routes it to the RAG agent for the right team (HR, IT or Finance), which answers citing its source. An evaluator agent scores every answer.",
+    stack: ["Python", "LangChain", "OpenAI", "Chroma", "Langfuse", "Pydantic"],
+    metrics: [
+      { value: "17/17", label: "questions routed to the right team" },
+      { value: "8.7/10", label: "average quality per the evaluator" },
+    ],
+    cover: "agents",
+    codeUrl: `${GITHUB}/multi-agent-support`,
+  },
+  {
     slug: "voice-receptionist",
     tag: "Voice agent",
     title: "Lucía, AI voice receptionist",
@@ -67,30 +112,16 @@ export const PROJECTS: Project[] = [
     liveUrl: "https://alma-host-frontend.vercel.app/",
   },
   {
-    slug: "multi-agent-support",
-    tag: "Multi-agent system",
-    title: "Multi-agent internal support",
-    description:
-      "An orchestrator agent classifies each internal question and routes it to the RAG agent for the right team (HR, IT or Finance), which answers citing its source. An evaluator agent scores every answer.",
-    stack: ["Python", "LangChain", "OpenAI", "Chroma", "Langfuse", "Pydantic"],
-    metrics: [
-      { value: "17/17", label: "questions routed to the right team" },
-      { value: "8.7/10", label: "average quality per the evaluator" },
-    ],
-    cover: "agents",
-    codeUrl: `${GITHUB}/multi-agent-support`,
-  },
-  {
-    slug: "marchand-ramos-web",
+    slug: "canales-hernandez-abogados",
     tag: "Corporate website",
-    title: "Marchand Ramos Contratistas Generales",
+    title: "Canales Hernández Abogados",
     description:
-      "Corporate website for a Peruvian construction company building commercial buildings, housing and civil works. I handled design, frontend and deployment: services, project portfolio and contact, with optimized images and SEO for Google.",
+      "Website for a law firm in San Isidro, Lima, focused on litigation, white-collar crime, compliance and mining traceability. It has a page for each practice area, team profiles with their PDF publications, a clients page and WhatsApp contact by topic, with local SEO and structured data.",
     stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vercel"],
     metrics: [],
-    image: "/images/projects/marchand-ramos.webp",
-    imageAlt: "Marchand Ramos Contratistas Generales website home page",
-    liveUrl: "https://marchand-ramos-web.vercel.app/",
+    image: "/images/projects/canales-hernandez.webp",
+    imageAlt: "Homepage of the Canales Hernández Abogados website",
+    liveUrl: "https://canaleshernandezabogados.com",
   },
   {
     slug: "contract-comparison-agent",
