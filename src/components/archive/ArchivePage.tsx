@@ -15,7 +15,7 @@ export default function ArchivePage({ locale }: { locale: Locale }) {
   return (
     <>
       <CursorSpotlight />
-      <main className="relative z-10 mx-auto min-h-screen w-full max-w-[1400px] px-6 py-16 md:px-12 lg:px-16 lg:py-24">
+      <main className="relative z-10 mx-auto min-h-screen w-full max-w-350 px-6 py-16 md:px-12 lg:px-16 lg:py-24">
         <div className="flex items-center justify-between gap-6">
           <Link
             href={localePath(locale, "/")}

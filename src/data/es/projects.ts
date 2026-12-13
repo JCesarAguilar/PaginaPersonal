@@ -23,7 +23,7 @@ export const PROJECTS: Project[] = [
       { value: "+100", label: "clientes contactaron a un abogado" },
       { value: "x15", label: "impresiones en Google en dos meses" },
     ],
-    image: "/images/projects/redlegal.webp",
+    image: "/images/projects/redlegal-home.webp",
     imageAlt: "Captura de RedLegal.pe en funcionamiento",
     liveUrl: "https://redlegal.pe",
   },
