@@ -5,7 +5,7 @@ const GITHUB = "https://github.com/JCesarAguilar";
 export const PROJECTS: Project[] = [
   {
     slug: "redlegal",
-    tag: "Product in production",
+    tag: "Own product",
     title: "RedLegal.pe",
     description:
       "Live legal marketplace that connects people in Peru with verified lawyers by practice area and city, with direct WhatsApp contact and paid subscriptions for lawyers. I built it end to end, from product to deployment.",

@@ -5,7 +5,7 @@ const GITHUB = "https://github.com/JCesarAguilar";
 export const PROJECTS: Project[] = [
   {
     slug: "redlegal",
-    tag: "Producto en producción",
+    tag: "Producto propio",
     title: "RedLegal.pe",
     description:
       "Marketplace legal en producción que conecta a personas con abogados verificados en Perú por especialidad y ciudad, con contacto directo por WhatsApp y suscripciones de pago para abogados. Lo construí de punta a punta, del producto al despliegue.",
