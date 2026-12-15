@@ -37,7 +37,7 @@ export const PROJECTS: Project[] = [
     metrics: [],
     image: "/images/projects/marchand-ramos.webp",
     imageAlt: "Inicio del sitio web de Marchand Ramos Contratistas Generales",
-    liveUrl: "https://marchand-ramos-web.vercel.app/",
+    liveUrl: "https://marchandgroup.pe/",
   },
   {
     slug: "atenia",
@@ -108,7 +108,7 @@ export const PROJECTS: Project[] = [
     ],
     image: "/images/projects/alma-host.webp",
     imageAlt: "Inicio del sitio web de Alma Host",
-    liveUrl: "https://alma-host-frontend.vercel.app/",
+    liveUrl: "https://almaresidence.pe/",
   },
   {
     slug: "canales-hernandez-abogados",
